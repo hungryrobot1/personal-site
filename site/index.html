@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Zachary Grunenberg</title>
+  <meta name="description" content="Personal site — writing and projects." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Crimson+Pro:ital,wght@0,400;0,600;1,400&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap"
+    rel="stylesheet" />
+  <script>
+    // Set before first paint so the page never flashes light-then-dark.
+    (function () {
+      try {
+        var saved = localStorage.getItem('personal-site:theme');
+        var mode = ['light', 'dark'].includes(saved) ? saved : null;
+        var theme = mode || (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+        document.documentElement.dataset.theme = theme;
+      } catch (e) { }
+    })();
+  </script>
+  <link rel="stylesheet" href="/src/styles/main.css" />
+</head>
+
+<body>
+  <div class="page">
+    <header class="site-header">
+      <span class="site-header__name">Zachary Grunenberg</span>
+      <nav class="site-header__nav">
+        <a href="#projects">Projects</a>
+        <a href="#writing">Writing</a>
+        <button class="theme-toggle" id="theme-toggle" type="button"></button>
+      </nav>
+    </header>
+
+    <section class="section bio">
+      <p>
+        After studying the Great Books at St. John's College (Santa Fe), I spent
+        a couple years in risk management consulting for private equity clients,
+        on a human capital risk team, before leaving to teach myself computer programming.
+      </p>
+      <p>
+        As a student of the history of math and philosophy, the through-line of my
+        present work is to not accept an answer or argument just because it sounds plausible.
+        Instead, I always try to uncover the more difficult—and often subtle—fundamental questions.
+
+        This principle shows up in the DNA of my flagship project Enchiridion,
+        which insists on engaging with primary soures; it shows up in an OCR pipeline
+        which distinguishes a transcription's fidelity from its correctness; and it shows
+        up in writing which stages viewpoints in full force before objecting to them.
+      </p>
+      <p>
+        I am a follower of Jesus, US Army reservist, currently located in Seattle.
+        Interested in developmental interpretability, AI-assisted learning,
+        EdTech and curriculum design, and dev tooling for language models. Roughly in that order.
+      </p>
+    </section>
+
+    <section class="section" id="projects">
+      <div class="section__label">Projects</div>
+      <div class="card-list" id="project-list"></div>
+    </section>
+
+    <section class="section" id="writing">
+      <div class="section__label">Writing</div>
+      <div class="card-list" id="writing-list"></div>
+    </section>
+
+    <footer class="site-footer">
+      <a href="https://github.com/hungryrobot1">github</a>
+    </footer>
+  </div>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+
+</html>

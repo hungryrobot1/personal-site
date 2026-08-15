@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Zachary Grunenberg — Writing</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Crimson+Pro:ital,wght@0,400;0,600;1,400&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap"
+    rel="stylesheet"
+  />
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('personal-site:theme');
+        var mode = ['light', 'dark'].includes(saved) ? saved : null;
+        var theme = mode || (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+        document.documentElement.dataset.theme = theme;
+      } catch (e) {}
+    })();
+  </script>
+  <script type="module" crossorigin src="./assets/essay-B8QUWM8P.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/content-DgIXdOJy.js">
+  <link rel="stylesheet" crossorigin href="./assets/content-rZUhpo0O.css">
+</head>
+<body>
+  <div class="page">
+    <article class="essay">
+      <div class="essay__bar">
+        <a class="essay__back" href="./index.html#writing">&larr; back</a>
+        <button class="theme-toggle" id="theme-toggle" type="button"></button>
+      </div>
+      <div id="essay-root">
+        <p class="essay__loading">Loading…</p>
+      </div>
+    </article>
+  </div>
+
+</body>
+</html>

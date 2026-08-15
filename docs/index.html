@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Zachary Grunenberg</title>
+  <meta name="description" content="Personal site — writing and projects." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Crimson+Pro:ital,wght@0,400;0,600;1,400&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap"
+    rel="stylesheet" />
+  <script>
+    // Set before first paint so the page never flashes light-then-dark.
+    (function () {
+      try {
+        var saved = localStorage.getItem('personal-site:theme');
+        var mode = ['light', 'dark'].includes(saved) ? saved : null;
+        var theme = mode || (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+        document.documentElement.dataset.theme = theme;
+      } catch (e) { }
+    })();
+  </script>
+  <script type="module" crossorigin src="./assets/main-M_g6mgWr.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/content-DgIXdOJy.js">
+  <link rel="stylesheet" crossorigin href="./assets/content-rZUhpo0O.css">
+</head>
+
+<body>
+  <div class="page">
+    <header class="site-header">
+      <span class="site-header__name">Zachary Grunenberg</span>
+      <nav class="site-header__nav">
+        <a href="#projects">Projects</a>
+        <a href="#writing">Writing</a>
+        <button class="theme-toggle" id="theme-toggle" type="button"></button>
+      </nav>
+    </header>
+
+    <section class="section bio">
+      <p>
+        I studied the Great Books at St. John's College, then spent a couple
+        years in human capital consulting before leaving to teach myself to
+        build software. What ties the two together — and everything below —
+        is one disposition: refuse the answer that merely sounds plausible,
+        and hold the harder question open instead. That shows up as a
+        seminar's insistence on reading the text itself; it shows up in an
+        OCR pipeline that distinguishes fidelity from correctness; it shows
+        up in essays that stage an objection fully before answering it.
+      </p>
+      <p>
+        Currently in Seattle. Interested in developmental interpretability,
+        AI-assisted curriculum and EdTech, and dev tooling for language
+        models — roughly in that order.
+      </p>
+    </section>
+
+    <section class="section" id="projects">
+      <div class="section__label">Projects</div>
+      <div class="card-list" id="project-list"></div>
+    </section>
+
+    <section class="section" id="writing">
+      <div class="section__label">Writing</div>
+      <div class="card-list" id="writing-list"></div>
+    </section>
+
+    <footer class="site-footer">
+      <a href="https://github.com/hungryrobot1">github</a>
+    </footer>
+  </div>
+
+</body>
+
+</html>

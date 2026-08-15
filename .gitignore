@@ -1,0 +1,9 @@
+# Dependencies — anywhere in the tree.
+node_modules/
+
+# macOS.
+.DS_Store
+
+# Note: docs/ is deliberately NOT ignored. It is the build output, but GitHub
+# Pages serves the site from it, so it has to be committed. Never edit it by
+# hand — `npm run build` empties it. Source lives in site/.
