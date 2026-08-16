@@ -44,7 +44,7 @@ export const ESSAYS = [
     slug: 'memetic-time-machine',
     title: 'Memetic Time Machine',
     meta: '2026',
-    dek: 'From molecular phylogenetics to a hypothetical rigorous science of memetics — Rousseau, the Library of Alexandria, and GPT-4o as the first model to exert selection pressure on its own survival.',
+    dek: 'From molecular phylogenetics to a hypothetical rigorous science of memetics — Rousseau, the Library of Alexandria, and GPT-4o as the first model to exert selection pressure on its own survival. Comes with series of reproducible interpretability experiments in Colab Notebook.',
     file: 'memetic-time-machine.md',
   },
 ];
